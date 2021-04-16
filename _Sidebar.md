@@ -6,7 +6,7 @@
 ## The Machinery
 * [[Movement]]  
 * [[Ingredients]]
-* [[Power ups  
+* [[Power ups]]  
 ## Programmer Documentation
 * [[Git and Unity Setup]]
 * [[Project Conventions]] 
