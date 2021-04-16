@@ -1,7 +1,7 @@
 * [[Bottled up|Home]]
 
 The Team
-* [[Team Roles]]
+* [[Team Roles|The team]]
 
 The Platform
 
