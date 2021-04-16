@@ -7,7 +7,7 @@
 * [[Movement]]  
 * [[Ingredients]]
 * [[Power ups]]  
-## Programmer Documentation
+## Technical Documentation
 * [[Git and Unity Setup]]
 * [[Project Conventions]] 
 * [[Programming Conventions]]   
