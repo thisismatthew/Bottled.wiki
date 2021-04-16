@@ -5,6 +5,9 @@
 [[The Schedule]]  
 ## The Machinery
 * [[Movement]]  
-* [[Ingredients]]  
+* [[Ingredients]]
+* [[Power ups  
 ## Programmer Documentation
-* [[Git and Unity Setup]]  
+* [[Git and Unity Setup]]
+* [[Project Conventions]] 
+* [[Programming Conventions]]   
