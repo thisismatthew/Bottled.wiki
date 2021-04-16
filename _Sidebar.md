@@ -1,4 +1,4 @@
-* [[Bottled up|Home]]
+* [[Home|Home]]
 
 The Team
 * [[Team Roles|The team]]
