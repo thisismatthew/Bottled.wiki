@@ -7,4 +7,4 @@ Potions are created with in the cauldron, see [[ingredients]] for more informati
 ### Fire Sprout
 * Allows the player to shoot fire  
 ### Anit-gravity  
-*Can change the effects of gravity
+* Can change the effects of gravity
