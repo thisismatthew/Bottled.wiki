@@ -1,17 +1,15 @@
-* [[Home|Home]]
-
-The Team
-* [[Team Roles|The team]]
-
-The Platform
-
+* [[Home]]
+* [[Team Roles| The team]]
+* [[The Platform| The Platform]]
+* [[Audience |Audience
+* The Schedule
 The Machinery
-* [[Movement]]
-* [[Modules|Modules]]
+* [[Movement| Movement]]
+* [[Ingredients| Ingredients]]
 
-Brand Identity and Audience
+
 
 The Schedule
 
 Programmer Documentation
-* [[Git and Unity Setup|Getting Started with Git and Unity]]
+* [[Git and Unity Setup]]
