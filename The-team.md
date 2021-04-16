@@ -1,4 +1,4 @@
-Chris - Artist /nl
+Chris - Artist <br/>
 Franklin - Narrative
 Jessie - Programmer
 Julia - Artist
