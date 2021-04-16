@@ -3,8 +3,8 @@
 [[The Platform]]  
 [[Audience]]  
 [[The Schedule]]  
-The Machinery    
+## The Machinery
 * [[Movement]]  
 * [[Ingredients]]  
-Programmer Documentation
+## Programmer Documentation
 * [[Git and Unity Setup]]  
