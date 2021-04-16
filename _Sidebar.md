@@ -1,15 +1,15 @@
-* [[Home]]
-* [[Team Roles| The team]]
-* [[The Platform| The Platform]]
-* [[Audience |Audience
-* The Schedule
+Home
+Team Roles
+The Platform
+Audience
+The Schedule
 The Machinery
-* [[Movement| Movement]]
-* [[Ingredients| Ingredients]]
+* Movement
+* Ingredients
 
 
 
 The Schedule
 
 Programmer Documentation
-* [[Git and Unity Setup]]
+* Git and Unity Setup
