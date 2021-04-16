@@ -1,10 +1,10 @@
 Chris - Artist <br/>
-Franklin - Narrative
-Jessie - Programmer
-Julia - Artist
-Lachlan - Programmer 
-Matt - Programmer/Producer
-Will - Programmer
+Franklin - Narrative <br/>
+Jessie - Programmer <br/>
+Julia - Artist <br/>
+Lachlan - Programmer <br/>
+Matt - Programmer/Producer <br/>
+Will - Programmer <br/>
 
 
 
