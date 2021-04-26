@@ -1,7 +1,7 @@
 [[Home]]  
 [[Team Roles]]  
 [[The Platform]]  
-[[Audience]]  
+[[Brand Identity and Intended Audience]]  
 [[The Schedule]]  
 ## The Machinery
 * [[Movement]]  
