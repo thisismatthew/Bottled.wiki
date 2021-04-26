@@ -1,1 +1,1 @@
-PC and webGL
+The game is intended for play on a PC with controls for both keyboard and mouse set ups and a connected gamepad controller set up. We also work on a WebGL demo version of the game to be playable within a web browser online.
