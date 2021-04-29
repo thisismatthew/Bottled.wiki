@@ -7,7 +7,9 @@ The basics for setting up the repository and unity:
 
 * In the top left of our repository, click `Code` and press `clone`
 
-* The open up Source tree and in the top left corner click 'file' and select 'clone' from the drop down
+* The open up Source tree and in the top left corner click `file` and select `clone` from the drop down
+
+* Paste the copied URL from the online repository and the source and choose a desired location and name for the folder on your local device
 
 ## Unity
 
