@@ -1,9 +1,11 @@
-## Bottled up
+## Bottled
 [[Home]]  
 [[Team Roles]]  
 [[The Platform]]  
-[[Brand Identity and Intended Audience]]  
-[[The Schedule]]  
+[[Brand Identity and Intended Audience]]
+## The Schedule
+* [[Iterations & Milestones]]
+* [[Task Management Tools]]
 ## The Machinery
 * [[Movement]]  
 * [[Ingredients]]
