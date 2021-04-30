@@ -4,6 +4,7 @@
 [[The Platform]]  
 [[Brand Identity and Intended Audience]]
 ## The Schedule
+* [[Scoped Features]]
 * [[Iterations & Milestones]]
 * [[Task Management Tools]]
 ## The Machinery
