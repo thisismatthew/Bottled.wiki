@@ -5,7 +5,7 @@
 [[Brand Identity and Intended Audience]]
 ## The Schedule
 * [[Scoped Features]]
-* [[Iterations & Milestones]]
+* [[Iterations and Milestones]]
 ## The Machinery
 * [[Movement]]  
 * [[Ingredients]]
