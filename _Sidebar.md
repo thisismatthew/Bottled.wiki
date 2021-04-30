@@ -6,7 +6,6 @@
 ## The Schedule
 * [[Scoped Features]]
 * [[Iterations & Milestones]]
-* [[Task Management Tools]]
 ## The Machinery
 * [[Movement]]  
 * [[Ingredients]]
