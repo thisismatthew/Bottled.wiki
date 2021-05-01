@@ -2,7 +2,6 @@ Matthew Jackson
  - Creative Director
  - Gameplay Programmer/Designer
  - Narrative Designer
- - Technical Artist
  - Audio Systems Programming
  - Producer <br/>
 
@@ -25,15 +24,14 @@ William Agnew
  - Character Rigger <br/>
 
 Jesse Gallo-Carson
- - Gameplay Designer/Programmer
- - Level Designer
- - Technical Artist <br/>
+ - Gameplay Designer
+ - Level Designer<br/>
 
 Lachlan Becirovic
- - Level Designer
+ - Producer
+ - Systems Designer
  - Gameplay Programmer <br/>
 
 Franklin Marthiens
  - Narrative Designer
- - Writer
- - Level Designer <br/>
+ - Writer<br/>
