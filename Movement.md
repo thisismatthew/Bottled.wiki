@@ -1,4 +1,4 @@
-![early movement development](https://imgur.com/a/jcBNx2J)
+![early movement development](https://i.imgur.com/7tI9LRv.mp4)
 
 As a 3D platformer, the movement and camera are paramount to the feel of the game and alone require a lot of development and experimentation. We have based the movement code off of a popular C# movement library for unity known as Kinematic Character System, using this as a foundation rather than the in-build Rigidbody System. To speed up development further in the prototyping phase we have used placeholder animations sourced from Mixamo.com. 
 
