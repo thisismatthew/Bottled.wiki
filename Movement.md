@@ -1,4 +1,7 @@
-Here are the planned movement & camera-related features in this 3D platformer:
+![early movement development](https://imgur.com/a/jcBNx2J)
+As a 3D platformer, the movement and camera are paramount to the feel of the game and alone require a lot of development and experimentation. We have based the movement code off of a popular C# movement library for unity known as Kinematic Character System, using this as a foundation rather than the in-build Rigidbody System. To speed up development further in the prototyping phase we have used placeholder animations sourced from Mixamo.com. 
+
+## Planned movement & Camera Features
 
 * Running - _The bottle runs in response to controller/keyboard input. Moving slowly when given gentle controller input and more quickly after prolonged input. The character should stick to moving platforms as long as they are stable._
 
@@ -14,11 +17,13 @@ Here are the planned movement & camera-related features in this 3D platformer:
 
 * Ledge Climb/Climbing - _The bottle should be able to grab onto ledges it can reach and shuffle along them, jump off from them, drop down, or jump up. This allows the bottle a greater means of movement in the more vertical levels._
 
-* Rolling - _When traveling at a great speed on the ground the bottle transitions from a run into a roll, gaining speed down slopes._
-
 * Coyote Time - _The bottle is able to jump a few milliseconds after leaving the ground walking off a ledge to allow for more satisfying jumps._
 
-**The Following Features are stretch goals if we are ahead of schedule:**
-* Multiple Bottles
-* Bouncing (trampolines)
-* Auto stopping at ledge edges
+**Wishlist Features**
+* Rolling - _When traveling at a great speed on the ground the bottle transitions from a run into a roll, gaining speed down slopes._
+
+* Multiple Bottles - _Being able to swap between different potion bottles filled with different potions could make space for more complex sequenced puzzles._
+
+* Bouncing (trampolines) - _Having bouncy sections in the level could create some fun vertical platforming puzzles._
+
+* Auto stopping at ledge edges - _In a game where falling from a ledge high up means your instant death, this feature could provide a real QoL boost. 
