@@ -1,3 +1,4 @@
+![Potion Jump](https://user-images.githubusercontent.com/47026654/116797161-01121000-ab26-11eb-903e-b4eedd96706a.PNG)
 
 As a 3D platformer, the movement and camera are paramount to the feel of the game and alone require a lot of development and experimentation. We have based the movement code off of a popular C# movement library for unity known as Kinematic Character System, using this as a foundation rather than the in-build Rigidbody System. To speed up development further in the prototyping phase we have used placeholder animations sourced from Mixamo.com. 
 
