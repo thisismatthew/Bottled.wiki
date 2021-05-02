@@ -10,6 +10,7 @@
 * [[Movement]]  
 * [[Ingredients]]
 * [[Potions]]  
+* [[Environment]]  
 ## Technical Documentation
 * [[Git and Unity Setup]]
 * [[Project Conventions]] 
