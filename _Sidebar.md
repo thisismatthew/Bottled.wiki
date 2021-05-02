@@ -11,7 +11,7 @@
 * [[Ingredients]]
 * [[Potions]]  
 * [[Environment]]  
-* [[Characters & Narrative]]  
+* [[Characters]]  
 ## Technical Documentation
 * [[Git and Unity Setup]]
 * [[Project Conventions]] 
