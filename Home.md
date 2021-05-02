@@ -1,6 +1,6 @@
 ![bottle logo](https://user-images.githubusercontent.com/47026654/116812035-dd83af80-ab8f-11eb-92af-323b624097b4.png)
 
-## A Short Summary of Bottled (working title)
+## A Quick Summary
 In this [3D platformer](https://github.com/thisismatthew/Group7-Capstone-2021/wiki/Movement), you play as a sentient potion bottle that searches for [[ingredients]] around the cottage to brew themselves into [[potions]] to solve [[environment]] puzzles in order to become a health potion to save your witch! 
 
 Explore the witches hut from the perspective of a [little potion bottle](https://github.com/thisismatthew/Group7-Capstone-2021/wiki/Characters) and unlock potions that you can become, which grant you powers and abilities, allowing you to take on more complex puzzles. 
