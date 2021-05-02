@@ -15,6 +15,6 @@ You can only hold one potion effect in your bottle at a time so the order in whi
 At the end of each puzzle, a new ingredient is brought back to the cauldron unlocking a new potion to become (which allows the player new abilities or movement options)!
 
 ### Gentle guidance from the witch
-While bed/couchbound, the witch will be a present character within the progression of the game, yelling to you throughout the tower to offer advice and guidance should you get stuck on a difficult puzzle or dead end. 
+While bed/couchbound, the witch will be one of the present [[characters]] within the progression of the game, yelling to you throughout the tower to offer advice and guidance should you get stuck on a difficult puzzle or dead end. 
 
 
