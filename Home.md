@@ -1,6 +1,6 @@
 ![bottle logo](https://user-images.githubusercontent.com/47026654/116798511-83ed9780-ab33-11eb-8c40-a643109fe31d.png)
 
-## A Short Summary
+## A Short Summary of Bottled (working title)
 In this 3D platformer, you play as a sentient potion bottle that searches for ingredients around the cottage to brew themselves into potions to solve environmental puzzles in order to become a health potion to save your witch! 
 
 Explore the witches hut from the perspective of a little potion bottle and unlock potions that you can become, which grant you powers and abilities, allowing you to take on more complex puzzles. 
