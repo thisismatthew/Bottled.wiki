@@ -1,8 +1,8 @@
 ## Bottled
-[[Home]]  
-[[Team Roles]]  
-[[The Platform]]  
-[[Brand Identity and Intended Audience]]
+* [[Home]]  
+* [[Team Roles]]  
+* [[The Platform]]  
+* [[Brand Identity and Intended Audience]]
 ## The Schedule
 * [[Scoped Features]]
 * [[Iterations and Milestones]]
