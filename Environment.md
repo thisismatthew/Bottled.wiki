@@ -1,3 +1,5 @@
+The environment contains challenges for the player and a world to explore. Here [[ingredients]] will placed high in the rafters, at the back of cobweb-filled broom cupboards, and ethereally bound by candle-lit rituals. The living document that the level designers use for puzzle ideation can be found [here](https://docs.google.com/spreadsheets/d/15q0Eysp2kRXHjjKN7uAeAOi0xqYpNm1_T05m_FGETJU/edit#gid=0). 
+
 ![Concept Art](https://media.discordapp.net/attachments/822307164647456798/834407534902640661/LivingRoom_Concept_01.png?width=676&height=676)
 
 Our game takes place inside of the witch's tower, focussing on this stage of development in her living room. It's our aim to make the living room in the same vein as Peach's Palace in Super Mario 64, in that it is a place where the player can explore and enjoy simply controlling the character in the space, but may later be used as a hub to access other areas in the tower. 
