@@ -4,7 +4,7 @@ In this 3D platformer, you play as a sentient potion bottle that searches for in
 
 Explore the witches hut from the perspective of a little potion bottle and unlock potions that you can become, which grant you powers and abilities, allowing you to take on more complex puzzles. 
 
-## How It Works 
+## A Short Summary
 ### Different ingredients produce different potions 
 A fire potion could be spilled to ignite objects, a corked levitation potion allows for low gravity jumping, a sticky goo can be slung out from the top of the bottle to be used as a grappling hook. very open for experimentation in the design stage
 
