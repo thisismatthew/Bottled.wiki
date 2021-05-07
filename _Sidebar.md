@@ -15,3 +15,7 @@
 ## Technical Documentation
 * [[Git and Unity Setup]]
 * [[Project Conventions]] 
+* [[Toon Shader]]
+* [[Liquid Shader]]
+* [[Kinematic Character Controller]]
+* [[Potion & Ingredients System]]
