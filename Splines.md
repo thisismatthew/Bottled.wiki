@@ -1,0 +1,2 @@
+![Screenshot 2021-05-10 095208](https://user-images.githubusercontent.com/47026654/117591063-ed922500-b175-11eb-9ba0-6385d6ebed70.png)
+To enable ease of use for climbing and creating sections for which the player camera has to dynamically move along a defined area we have implimented a spline tool. The spline tool was created using [this tutorial. ](https://www.youtube.com/watch?v=T8pZiWQZ63g)
