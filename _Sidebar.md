@@ -18,4 +18,5 @@
 * [[Toon Shader]]
 * [[Liquid Shader]]
 * [[Kinematic Character Controller]]
+* [[Splines]]
 * [[Potion & Ingredients System]]
