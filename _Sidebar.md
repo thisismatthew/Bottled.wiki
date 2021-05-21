@@ -3,6 +3,7 @@
 * [[Team Roles]]  
 * [[The Platform]]  
 * [[Brand Identity and Intended Audience]]
+* [[Story Bible]]
 ## The Schedule
 * [[Scoped Features]]
 * [[Iterations and Milestones]]
