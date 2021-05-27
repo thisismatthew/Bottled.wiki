@@ -8,6 +8,8 @@
 
 ## Noodles
 
+![](https://user-images.githubusercontent.com/47026654/116812300-7d8e0880-ab91-11eb-96d3-ad9d0bee8f84.png)
+
 Hello! (insert creator name)! I’m a bottle that you created.  I'm sorry I didn’t heed your call right away. Happy to be your of service. I'm quite small so I might not be able to do the bigger chores but I can mix potions for you!
 
 I always watch you in awe; you are such a hard-working witch. One day I hope I can serve you one day.
@@ -21,6 +23,9 @@ Loyal, His emotion/state of mind Depends on the potion in his body.
 </details>
 
 ## Hérrlich
+
+![](https://user-images.githubusercontent.com/47026654/116812300-7d8e0880-ab91-11eb-96d3-ad9d0bee8f84.png)
+
 THIS IS A SUCH A MESS! Where did it go wrong? Maybe if I . . . rest . . . a bit . . .
 
 I Ooh. Now, where was I? Potion bottle . . . help me! 
@@ -83,7 +88,7 @@ Cultivated from the witch's garden in the morning. It has a different taste than
 
 ### Fire potion
 
-####Jalapeno
+#### Jalapeno
 Heat Heat-producing spices. We can extract its capsaicin to produce heat. Hope she doesn’t burn her tongue.
 
 #### Dragon's scale
@@ -110,7 +115,7 @@ Colorless, odorless gas; is highly flammable. I hope she doesn’t hurt herself
 #### Strange mushroom
 A strange mushroom that she kept on her desk. It can make you 'High'.
 
-####Foam
+#### Foam
 Light substance that can be found in everyday life. Sometimes the simplest things contain magical properties too!
 
 #### Stardust
