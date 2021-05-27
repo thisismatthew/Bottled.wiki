@@ -7,9 +7,29 @@
 # Character
 
 ## Noodles
+
+Hello! (insert creator name)! I’m a bottle that you created.  I'm sorry I didn’t heed your call right away. Happy to be your of service. I'm quite small so I might not be able to do the bigger chores but I can mix potions for you!
+
+I always watch you in awe; you are such a hard-working witch. One day I hope I can serve you one day.
+
+<i>(Nb: I did this because in eastern culture esp in japan they believe that every item has ‘spirit’ on it hence why the potion bottles are sentient even before being animated.)</i>
+
+<details>
+<summary> Characteristic</summary>
+<br>
 Loyal, His emotion/state of mind Depends on the potion in his body.
+</details>
 
 ## Hérrlich
+THIS IS A SUCH A MESS! Where did it go wrong? Maybe if I . . . rest . . . a bit . . .
+
+I Ooh. Now, where was I? Potion bottle . . . help me! 
+
+Now . . . many of the items in this cottage are animated! Some of the books fly, and the brooms sweep the floor by themselves. Use these items to help you move around.
+
+
+I’m feeling really dizzy and can’t get up. Your first task can be to find the ingredients for a rejuvenating tea, then brew it and bring it back to me.
+
 Smart, Clumsy, Forgetful 
 
 # Dialogue samples
