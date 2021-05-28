@@ -1,20 +1,12 @@
-<details>
-<summary># test sub</summary>
-<br>
-# tests ub
-</details>
-
-# Character
+# Characters
 
 ## Noodles
-
-![](https://user-images.githubusercontent.com/47026654/116812300-7d8e0880-ab91-11eb-96d3-ad9d0bee8f84.png)
 
 Hello! (insert creator name)! I’m a bottle that you created.  I'm sorry I didn’t heed your call right away. Happy to be your of service. I'm quite small so I might not be able to do the bigger chores but I can mix potions for you!
 
 I always watch you in awe; you are such a hard-working witch. One day I hope I can serve you one day.
 
-<i>(Nb: I did this because in eastern culture esp in japan they believe that every item has ‘spirit’ on it hence why the potion bottles are sentient even before being animated.)</i>
+<i>(Nb: I did this because in eastern culture esp in Japan they believe that every item has ‘spirit’ on it hence why the potion bottles are sentient even before being animated.)</i>
 
 <details>
 <summary> Characteristic</summary>
@@ -23,8 +15,6 @@ Loyal, His emotion/state of mind Depends on the potion in his body.
 </details>
 
 ## Hérrlich
-
-![](https://user-images.githubusercontent.com/47026654/116812300-7d8e0880-ab91-11eb-96d3-ad9d0bee8f84.png)
 
 THIS IS A SUCH A MESS! Where did it go wrong? Maybe if I . . . rest . . . a bit . . .
 
