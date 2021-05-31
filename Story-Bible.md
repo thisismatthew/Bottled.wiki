@@ -76,7 +76,7 @@ When the character dies
 #### Morning dew
 * Cultivated from the witch's garden in the morning. It has a different taste than the usual water, It’s so refreshing!
 
-### Fire potion
+### * Fire potion
 
 #### Jalapeno
 * Heat Heat-producing spices. We can extract its capsaicin to produce heat. Hope she doesn’t burn her tongue.
