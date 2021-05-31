@@ -61,7 +61,8 @@ When the character dies
 
 ### Herbal tea
 
-#### Dried leaves - * One of the witch's favorite herbal teas. She handpicked the leaves by herself. It has a calming effect with a sweet fragrance. Hope she will like it!
+#### Dried leaves - 
+* One of the witch's favorite herbal teas. She handpicked the leaves by herself. It has a calming effect with a sweet fragrance. Hope she will like it!
 
 #### Sugar
 Don’t forget to put sugar on it! The witch has a sweet tooth, but you shouldn’t overdo it.
