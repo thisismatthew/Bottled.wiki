@@ -61,71 +61,71 @@ When the character dies
 
 ### Herbal tea
 
-#### Dried leaves - 
+#### Dried leaves  
 * One of the witch's favorite herbal teas. She handpicked the leaves by herself. It has a calming effect with a sweet fragrance. Hope she will like it!
 
 #### Sugar
-Don’t forget to put sugar on it! The witch has a sweet tooth, but you shouldn’t overdo it.
+* Don’t forget to put sugar on it! The witch has a sweet tooth, but you shouldn’t overdo it.
 
 #### Milk
-A liquid secreted from female mammals. A proper tea should have this~! I hope she doesn’t take it from weird animals.
+* A liquid secreted from female mammals. A proper tea should have this~! I hope she doesn’t take it from weird animals.
 
 #### Water
-Good ol’ water, needed to dissolve the tea. Make sure it's warm! She likes it that way
+* Good ol’ water, needed to dissolve the tea. Make sure it's warm! She likes it that way
 
 #### Morning dew
-Cultivated from the witch's garden in the morning. It has a different taste than the usual water, It’s so refreshing!
+* Cultivated from the witch's garden in the morning. It has a different taste than the usual water, It’s so refreshing!
 
 ### Fire potion
 
 #### Jalapeno
-Heat Heat-producing spices. We can extract its capsaicin to produce heat. Hope she doesn’t burn her tongue.
+* Heat Heat-producing spices. We can extract its capsaicin to produce heat. Hope she doesn’t burn her tongue.
 
 #### Dragon's scale
-Plucked  out from a mythical creature- extremely rare. It's dangerous to go out and harvest this but apparently she got this "from someone she knows"
+* Plucked  out from a mythical creature- extremely rare. It's dangerous to go out and harvest this but apparently she got this "from someone she knows"
 
 #### Will-o-wisp
-Floating bluish flame that she kept in a jar. It seems to be ever- burning. It doesn't hurt and when you take some of the flame out like cotton candy
+* Floating bluish flame that she kept in a jar. It seems to be ever- burning. It doesn't hurt and when you take some of the flame out like cotton candy
 
 #### Glowing rock
-A rock found inside a volcano. It glows dimly but surely, and it stores magical energy. Sometimes she uses it as a night lamp.
+* A rock found inside a volcano. It glows dimly but surely, and it stores magical energy. Sometimes she uses it as a night lamp.
 
 
 #### Firefly
-An insect that can be found in a marsh or wet woodland. By secreting this bioluminescent insect we can spark fire.
+* An insect that can be found in a marsh or wet woodland. By secreting this bioluminescent insect we can spark fire.
  
 #### Gunpowder
-A powder that is explodes easily. Used for basic gunfire crafting.
+* A powder that is explodes easily. Used for basic gunfire crafting.
 
 #### Methane
-Colorless, odorless gas; is highly flammable. I hope she doesn’t hurt herself
+* Colorless, odorless gas; is highly flammable. I hope she doesn’t hurt herself
 
 ### Floating potion
 
 #### Strange mushroom
-A strange mushroom that she kept on her desk. It can make you 'High'.
+* A strange mushroom that she kept on her desk. It can make you 'High'.
 
 #### Foam
-Light substance that can be found in everyday life. Sometimes the simplest things contain magical properties too!
+* Light substance that can be found in everyday life. Sometimes the simplest things contain magical properties too!
 
 #### Stardust
-A dust gathered by the beach. At night, stardust can be found because it sparks in the moonlight. Though it's beautiful it contains strange properties.
+* A dust gathered by the beach. At night, stardust can be found because it sparks in the moonlight. Though it's beautiful it contains strange properties.
 
 #### Meteorite
-A rock that fell from space. Has unknown potential yet to be discovered. If you see it fall from the sky, don't forget to make a wish!
+* A rock that fell from space. Has unknown potential yet to be discovered. If you see it fall from the sky, don't forget to make a wish!
 
 #### Star glitter
-Sparkly and glittery, this is man-made and used to perform certain rituals. Created by imbuing sand into moonlight when a full moon comes out. 
+* Sparkly and glittery, this is man-made and used to perform certain rituals. Created by imbuing sand into moonlight when a full moon comes out. 
 
 #### Exotic feather
-A beautiful feather, very colorful and has a strange magical power. It is stored in a jar but because of its magical power, the jar floats around by itself.
+* A beautiful feather, very colorful and has a strange magical power. It is stored in a jar but because of its magical power, the jar floats around by itself.
  
 #### Avtur
-An energy source that is powerful enough to fly a metal bird (Though it's so powerful not many know how to use this substance).
+* An energy source that is powerful enough to fly a metal bird (Though it's so powerful not many know how to use this substance).
 
 #### Aerogel
-Condensed air. It's a very light and colorless, rare ingredient because it's hard to extract. Sometimes she forgets where does she stored it.
+* Condensed air. It's a very light and colorless, rare ingredient because it's hard to extract. Sometimes she forgets where does she stored it.
 
 #### Light Metal alloy
-Very light metal that can sit on a dandelion and not bend it.
+* Very light metal that can sit on a dandelion and not bend it.
 
