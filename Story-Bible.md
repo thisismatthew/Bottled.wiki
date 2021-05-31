@@ -57,7 +57,7 @@ When the character dies
 “Oh dear, look at you. Give me a moment to fix you up”
 “I'm going to fix your boo-boo”
 
-## Possible ingredients
+# Possible ingredients
 
 ### Herbal tea
 
