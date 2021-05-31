@@ -2,7 +2,7 @@
 
 ## Noodles
 
-Hello! (insert creator name)! I’m a bottle that you created.  I'm sorry I didn’t heed your call right away. Happy to be your of service. I'm quite small so I might not be able to do the bigger chores but I can mix potions for you!
+Hello! Hérrlich! I’m a bottle that you created.  I'm sorry I didn’t heed your call right away. Happy to be your of service. I'm quite small so I might not be able to do the bigger chores but I can mix potions for you!
 
 I always watch you in awe; you are such a hard-working witch. One day I hope I can serve you one day.
 
@@ -61,8 +61,7 @@ When the character dies
 
 ### Herbal tea
 
-#### Dried leaves
-One of the witch's favorite herbal teas. She handpicked the leaves by herself. It has a calming effect with a sweet fragrance. Hope she will like it!
+#### Dried leaves - * One of the witch's favorite herbal teas. She handpicked the leaves by herself. It has a calming effect with a sweet fragrance. Hope she will like it!
 
 #### Sugar
 Don’t forget to put sugar on it! The witch has a sweet tooth, but you shouldn’t overdo it.
