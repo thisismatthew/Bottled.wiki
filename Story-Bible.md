@@ -1,20 +1,16 @@
 # Characters
 
-## Noodles
+## The Bottle (Noodles)
 
-Hello! Hérrlich! I’m a bottle that you created.  I'm sorry I didn’t heed your call right away. Happy to be your of service. I'm quite small so I might not be able to do the bigger chores but I can mix potions for you!
+"Hello! Witch! I’m a bottle that you created.  I'm sorry I didn’t heed your call right away. Happy to be your of service. I'm quite small so I might not be able to do the bigger chores but I can mix potions for you!"
 
 I always watch you in awe; you are such a hard-working witch. One day I hope I can serve you one day.
 
-<i>(Nb: I did this because in eastern culture esp in Japan they believe that every item has ‘spirit’ on it hence why the potion bottles are sentient even before being animated.)</i>
+<i>(Nb: I did this because in eastern culture esp in Japan they believe that every item has ‘spirit’ on it hence why the potion bottles are sentient even before being animated.)<i>
 
-<details>
-<summary> Characteristic</summary>
-<br>
-Loyal, His emotion/state of mind Depends on the potion in his body.
-</details>
+His characteristics are loyal, His emotion/state of mind Depends on the potion in his body.
 
-## Hérrlich
+## The Witch
 
 THIS IS A SUCH A MESS! Where did it go wrong? Maybe if I . . . rest . . . a bit . . .
 
@@ -31,16 +27,16 @@ Smart, Clumsy, Forgetful
 “To control the character, use the WASD keys. Move the camera with your Mouse”
 “Press SPACEBAR to jump”
 
-“To make things easier I will call you Noodles, ; how about that?”
+“To make things easier I will call you Noodles, how about that?”
 
-“So, please make me some tea? . I left some tea leaves in the attic.; they dry really well up there”
+“So, please make me some tea? I left some tea leaves in the attic.; they dry really well up there”
 
 “I think my Mana is leaking all over the place. Can you help me make a potion that relieves this?”
 “You can start by collecting the ingredients on the table.”
 
 “You can manipulate the potion in your body to alter your abilities. Your emotions may change as a side effect, but you’ll learn a lot each time you finish a new potion.”
 
-“There is the ingredient! Go! pick it up.”
+“There is the ingredient! Go! Pick it up.”
 
 “Congratulations! You made a Fire potion!”
 “Put it into your body and try to pour it into the ground!”
@@ -48,8 +44,8 @@ Smart, Clumsy, Forgetful
 “Please don't break those!”
 “Be careful dear!”
 
-“You know, maybe you should try to combine those ingredient!”
-“You know, maybe you should explore the area, ; you could find something interesting there!”
+“You know, maybe you should try to combine those ingredients!”
+“You know, maybe you should explore the area, you could find something interesting there!”
 
 “Don’t go that way!”
 
@@ -79,13 +75,13 @@ When the character dies
 ### Fire potion
 
 #### Jalapeno
-* Heat Heat-producing spices. We can extract its capsaicin to produce heat. Hope she doesn’t burn her tongue.
+* Heat-producing spices. We can extract its capsaicin to produce heat. Hope she doesn’t burn her tongue.
 
 #### Dragon's scale
-* Plucked  out from a mythical creature- extremely rare. It's dangerous to go out and harvest this but apparently she got this "from someone she knows"
+* Plucked out from a mythical creature- extremely rare. It's dangerous to go out and harvest this but apparently, she got this "from someone she knows"
 
 #### Will-o-wisp
-* Floating bluish flame that she kept in a jar. It seems to be ever- burning. It doesn't hurt and when you take some of the flame out like cotton candy
+* Floating bluish flame that she kept in a jar. It seems to be ever-burning. It doesn't hurt and when you take some of the flames out like cotton candy
 
 #### Glowing rock
 * A rock found inside a volcano. It glows dimly but surely, and it stores magical energy. Sometimes she uses it as a night lamp.
@@ -95,7 +91,7 @@ When the character dies
 * An insect that can be found in a marsh or wet woodland. By secreting this bioluminescent insect we can spark fire.
  
 #### Gunpowder
-* A powder that is explodes easily. Used for basic gunfire crafting.
+* A powder that explodes easily. Used for basic gunfire crafting.
 
 #### Methane
 * Colorless, odorless gas; is highly flammable. I hope she doesn’t hurt herself
@@ -121,10 +117,10 @@ When the character dies
 * A beautiful feather, very colorful and has a strange magical power. It is stored in a jar but because of its magical power, the jar floats around by itself.
  
 #### Avtur
-* An energy source that is powerful enough to fly a metal bird (Though it's so powerful not many know how to use this substance).
+* An energy source that is powerful enough to fly a metal bird (Though it's so powerful, not many know how to use this substance).
 
 #### Aerogel
-* Condensed air. It's a very light and colorless, rare ingredient because it's hard to extract. Sometimes she forgets where does she stored it.
+* Condensed air. It's a very light and colorless, rare ingredient because it's hard to extract. Sometimes she forgets where does she store it.
 
 #### Light Metal alloy
 * Very light metal that can sit on a dandelion and not bend it.
