@@ -37,7 +37,7 @@ The programming team uses[ this trello](https://trello.com/b/VpaMTU71) to track 
 + Picking Up Objects
 + Cracking/Resetting
 + Dynamic Camera (Locking In Areas)
-+ Fire Spout Interactions
++ Fire Spout Interactions Testing
 + Bug Fixing
 + Climbing System Development
 ```
@@ -99,9 +99,23 @@ The programming team uses[ this trello](https://trello.com/b/VpaMTU71) to track 
 + Cauldron particles 
 - Placeholder Witch Asset
 ```
-## Milestone Two: Bottled ALPHA 2.0 - Playtesting & Redesigns (2/8/21 - 29/8/21)
 
+## Milestone Two: Bottled ALPHA 2.0 - Potion Powerups & Asset Creation (2/8/21 - 31/8/21)
+Within this month of development, we aim to focus on adding in the potion powerups and the puzzle systems that support them, as well as producing assets to flesh out the main level. When we reach this milestone at the end of this period of development we will have reached the feature lock on the game for the PAX demo. 
 
-## Milestone Three: Bottled Beta 1.0 - Feature Lock & Polishing (30/8/21 - 27/9/21)
+### Iteration 1
+### Iteration 2
+### Iteration 3
+### Iteration 4
 
+## Milestone Three: Bottled BETA 1.0 - Playtesting, Bugfixes, & Redesigns (2/8/21 - 29/8/21)
+During this month of development, we will be focused on tweaking and making changes to the game using the tools we have developed. Getting the jump to feeling just right, playing through the challenges in the levels, etc... Identifying what aspects of the game feel fun to play and what needs work. 
+
+### Iteration 1
+### Iteration 2
+### Iteration 3
+### Iteration 4
+
+## Milestone Four: Bottled BETA 2.0 - Bugfixing & and PAX Build (30/9/21 - 7/10/21)
+This final week will be used for preparing the PAX demo and supporting materials for the booth. Mostly bug fixing and final tweaking of values. There should be backup builds stored on multiple drives throughout the week. 
 
