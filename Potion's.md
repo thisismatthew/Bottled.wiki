@@ -3,3 +3,5 @@ All our potions will be created from a list of attributes that will be swapped i
 * Use - This allows an attribute to have a function, eg shoot a substance out.
 * Equip - Allows attributes to be changed for the potion for example speed or colour.
 * Unequip - Removes all these attributes to clear the slate for the next potion.
+
+Each of these potions will be linked to a recipe which is explained in detail 
