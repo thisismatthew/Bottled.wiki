@@ -15,7 +15,7 @@ When an ingredient is dropped into the cauldron it will delete the game object, 
 * Recipe in progress will be cleared and counter reduced to 0
 * Respawn the ingredients
 
-###Distributor
+### Distributor
 The distributor is a list of attributes that can be given to the player when activated, when this is done it should remove all of the current attributes the player has and replace them with those of the new potion. If the player isn't making a new potion but has used up all of there old potion they can also return to the distributor refill there previous potion. The distributer is activated when the player goes within a certain area near the caldron which triggers a collision collider which will send forth a ladle that will follow the character and fill them up once it gets close enough. The distributor will have its contents switched out when ever a new recipe is made within the cauldron.
 
 
