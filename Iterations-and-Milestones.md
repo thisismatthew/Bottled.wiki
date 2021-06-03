@@ -4,7 +4,7 @@ After the first two iterations, we discovered that the use of a Gantt chart to t
 
 The programming team uses[ this trello](https://trello.com/b/VpaMTU71) to track weekly progress, and the art team is following [this internal document](https://docs.google.com/document/d/1dULsFSOIlBd13a77ApRo9uy1rslMck-OHfUkaOCHSSk/edit). 
 
-## Milestone One: Bottled Alpha - Core Features
+## Milestone One: Bottled Alpha 1.0 - Core Features (3/4/21 - 3/6/21)
 ### Iteration One - Prototyping & Experimentation (_3/4/21 - 16/4/21_)
 **Programming**
 ```diff
@@ -34,13 +34,12 @@ The programming team uses[ this trello](https://trello.com/b/VpaMTU71) to track 
 ### Iteration Two - Core Feature Development (_17/4/21 - 1/5/21_)
 **Programming**
 ```diff
-+ Pushing
-+ Pulling
++ Picking Up Objects
 + Cracking/Resetting
 + Dynamic Camera (Locking In Areas)
 + Fire Spout Interactions
 + Bug Fixing
-+ Climbing Ledges
++ Climbing System Development
 ```
 **Design**
 ```diff
@@ -50,9 +49,9 @@ The programming team uses[ this trello](https://trello.com/b/VpaMTU71) to track 
 ```
 **Art**
 ```diff
-+ Noodles Model
++ Noodles Modeling
 + Environment Concept 
-+ Noodles Animation
++ Noodles Animation Placeholders
 + Environment Shader Research
 + Schedule Remaining Art Tasks
 ```
@@ -60,28 +59,28 @@ The programming team uses[ this trello](https://trello.com/b/VpaMTU71) to track 
 **Programming**
 ```diff
 + Fire Potion Development
-+ Ledge Climbing
++ Climbing
 + Ingredients/Cauldron Interaction
 + Checkpoints System
 + Cracking (FX) Development
-+ Coyote Time
+- Coyote Time
 ```
 **Design**
 ```diff
-+ Finalise Greybox Main Level
++ Greybox Main Level
 + Draft Intro Dialogue
 ```
 **Art**
 ```diff
-+ Noodles Animation
++ Noodles Placeholder Animations
 + Greybox Environment Changes
 + Main Room Design Finalisation
 ```
 
-### Iteration Four - Core Feature Development (_2/5/21 - 15/5/21_)
+### Iteration Four - Core Feature Development (_15/5/21 - 03/6/21_)
 **Programming**
 ```diff
-+ Anti-Grav Potion Development
+- Anti-Grav Potion Development
 + Movement Code Documentation & Bugfixing
 + Unity Testing/Test Scenes
 + Profiling & Performance Benchmarking
@@ -97,10 +96,12 @@ The programming team uses[ this trello](https://trello.com/b/VpaMTU71) to track 
 **Art**
 ```diff
 + Main Room Object Creation
-+ Placeholder Witch Asset
-+ More Noodles Animation
++ Cauldron particles 
+- Placeholder Witch Asset
 ```
-## Milestone Two: Bottled Beta 1.0 - Playtesting & Redesigns
-## Milestone Three: Bottled Beta 2.0 - Polished Vertical Slice
+## Milestone Two: Bottled ALPHA 2.0 - Playtesting & Redesigns (2/8/21 - 29/8/21)
+
+
+## Milestone Three: Bottled Beta 1.0 - Feature Lock & Polishing (30/8/21 - 27/9/21)
 
 
