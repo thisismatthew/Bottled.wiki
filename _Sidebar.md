@@ -20,4 +20,4 @@
 * [[Liquid Shader]]
 * [[Kinematic Character Controller]]
 * [[Splines]]
-* [[Potion & Ingredients System]]
+* [[Ingredient and Recipe System]]
