@@ -23,6 +23,7 @@ Any new user input must be added and packaged in this struct if called in either
 # Character Controller
 This is the most complex script at the moment in the KCC collection. The script implements the ICharacterInterface. The character controller is where calculations about the character's velocity, orientation, and animations are performed using a Character Motor. The motor then passes its information to the Kinematic Character System. 
 ## Stable Movement
+![bottle_run](https://user-images.githubusercontent.com/47026654/120729279-15c93580-c522-11eb-9571-dac33efd1bfb.gif)
 The Character controller handles calculating stable movement that accommodates for moving platforms, it has been modified to account for accelerated movement over time within a threshold. 
 * DefaultStableMoveSpeed - The default speed that the player will first accelerate to.
 * ActualMoveSpeed - The current actual move speed of the player.
@@ -33,6 +34,7 @@ The Character controller handles calculating stable movement that accommodates f
 * OrientationMethod - two options in this drop down, facing towards the direction the player is headed or facing the way the camera is pointed. 
 
 ## Air Movement & Jumping
+![bottle_jump](https://user-images.githubusercontent.com/47026654/120729311-2c6f8c80-c522-11eb-96f6-e309566bc649.gif)
 Jumping has been modified so that the player is able to jump different heights depending on how long the jump button is held down. This was done by taking the maximum jump height desired and the desired time it would take to reach the apex of that jump and calculating the appropriate jump velocity and gravity. 
 * MaxAirMoveSpeed - the speed at which the character can move in the air. 
 * AirAccelerationSpeed - the acceleration of the character's arial movement. 
