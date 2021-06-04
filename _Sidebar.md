@@ -22,4 +22,4 @@
 * [[Splines]]
 * [[Ingredient and Recipe System]]
 * [[Potion's]]
-* [[Fire]] 
+* [[Flamable Objects]] 
