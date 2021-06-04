@@ -5,3 +5,5 @@ All our potions will be created from a list of attributes that will be swapped i
 * Unequip - Removes all these attributes to clear the slate for the next potion.
 
 Each of these potions will be linked to a recipe which is explained in detail on the page about the [[Ingredient and Recipe System]].
+
+![image](https://user-images.githubusercontent.com/42260261/120749979-dfeb7780-c548-11eb-839f-e9dff49d2141.png)
