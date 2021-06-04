@@ -46,6 +46,7 @@ Jumping has been modified so that the player is able to jump different heights d
 * JumpScalableForwardSpeed - the speed scale applied when the player jumps forwards. 
 
 ## Climbing
+![bottle_climb](https://user-images.githubusercontent.com/47026654/120729371-55901d00-c522-11eb-8bb9-33aaab192f8c.gif)
 Climbing is a new feature to the character controller, adding a new Character State enum to the controller. The system uses [[splines]] to create climbable sections for the player. 
 
 * ClimbingSpeed - the speed at which the player climbs
