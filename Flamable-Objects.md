@@ -1,1 +1,3 @@
+![NoodlesFlameOn](https://user-images.githubusercontent.com/47026654/120729103-ac492700-c521-11eb-9ffb-91f701620fe2.gif)
+
 Fire in our game currently has two sources, the player when equip with the fairy fire potion and live flames such as candles. Both of which will act in the same way because they will be utilizing the same script called flammable. Any game object equipped with this component will be able to catch on fire and set other flammable objects on fire. Flammable objects will have a sphere collider and when that collider detects a collision of a flammable object that is burning it will then also begin to burn.   
