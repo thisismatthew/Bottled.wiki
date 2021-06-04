@@ -15,6 +15,7 @@
 * [[Characters]]  
 ## Technical Documentation
 * [[Git and Unity Setup]]
+* [[Testing Plan]]
 * [[Project Conventions]] 
 * [[Liquid Shader]]
 * [[Kinematic Character Controller]]
