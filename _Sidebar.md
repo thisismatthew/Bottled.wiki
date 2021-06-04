@@ -16,10 +16,9 @@
 ## Technical Documentation
 * [[Git and Unity Setup]]
 * [[Project Conventions]] 
-* [[Toon Shader]]
 * [[Liquid Shader]]
 * [[Kinematic Character Controller]]
 * [[Splines]]
 * [[Ingredient and Recipe System]]
 * [[Potion's]]
-* [[Flamable Objects]] 
+* [[Flamable Objects]]
