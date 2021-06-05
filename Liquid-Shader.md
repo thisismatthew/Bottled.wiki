@@ -16,7 +16,8 @@ Used for tweaking the normals of the waves
 ### - Height
 Change the height of the liquid
 ### - Plane Normal
-Automatically generated angle for the top of the liquid
+Automatically generated angle for the top of the liquid. Must be normalised.
+![heightchange](https://user-images.githubusercontent.com/48538578/120878879-b858e580-c602-11eb-9903-329e73a9a1c8.gif)
 ### Smoothness
 ### Occlusion
 ### Alpha
