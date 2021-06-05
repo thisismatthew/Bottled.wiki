@@ -11,6 +11,7 @@ The Normal is passed to the shader, and the mesh is compressed to a height based
 ## SHADER Variables
 ### - Wave Density
 The wave density affects the number of waves that appears on top of the water's surface
+![wave](https://user-images.githubusercontent.com/48538578/120880328-3d48fc80-c60d-11eb-80c1-693996361a7a.gif)
 ### - Normal Contrast
 Used for tweaking the normals of the waves
 ### - Height
@@ -19,7 +20,8 @@ Change the height of the liquid
 ### - Sphere Radius
 This float is used for the cropping of deformations outside of the bottle's bounds, the radius should be kept at 0.385 at this time.
 ### - Plane Normal
-Automatically generated angle for the top of the liquid using a ray pointing to a swinging weight. Must be normalised.
+Automatically generated angle for the top of the liquid using a ray pointing to a swinging weight. Must be normalised lest the surface be concaved.
+![tilting](https://user-images.githubusercontent.com/48538578/120880290-f955f780-c60c-11eb-8f5a-b6b5f7f3c80a.gif)
 ### - Rotate & Rotate2
 Automatically generated based on the character's look direction. Used to reorientate the liquid and waves to face the character's direction.
 ### - Alpha
