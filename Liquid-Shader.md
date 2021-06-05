@@ -1,5 +1,6 @@
 # Liquid Shader
 ![TextureShaderGraph](https://user-images.githubusercontent.com/47026654/120729228-efa39580-c521-11eb-8bb0-b9dbefbe494f.png)
+![liquiddemo](https://user-images.githubusercontent.com/48538578/120878733-a3c81d80-c601-11eb-993a-d73c9c96be69.gif)
 ## How to use the current iteration of the Liquid Shader (Everything subject to change)
 ## List of currently implemented variables
 
