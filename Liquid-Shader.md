@@ -1,5 +1,4 @@
 # Liquid Shader
-![TextureShaderGraph](https://user-images.githubusercontent.com/47026654/120729228-efa39580-c521-11eb-8bb0-b9dbefbe494f.png)
 ![liquiddemo](https://user-images.githubusercontent.com/48538578/120878733-a3c81d80-c601-11eb-993a-d73c9c96be69.gif)
 ## How to use the current iteration of the Liquid Shader (Everything subject to change)
 ## List of currently implemented variables
@@ -7,36 +6,52 @@
 ## SHADER Variables
 ### - Wave Density
 The wave density affects the number of waves that appears on top of the water's surface
-### - Wave Deform Texture:
-This texture is automatically generated, and applies a deform to the top plane of the liquid to simulate waves
-### - Sphere Radius
-This float is used for the cropping of deformations outside of the bottle's bounds, the radius should be kept at 0.39.
 ### - Normal Contrast
 Used for tweaking the normals of the waves
 ### - Height
 Change the height of the liquid
-### - Plane Normal
-Automatically generated angle for the top of the liquid. Must be normalised.
 ![heightchange](https://user-images.githubusercontent.com/48538578/120878879-b858e580-c602-11eb-9903-329e73a9a1c8.gif)
-### Smoothness
-### Occlusion
+### - Sphere Radius
+This float is used for the cropping of deformations outside of the bottle's bounds, the radius should be kept at 0.385 at this time.
+### - Plane Normal
+Automatically generated angle for the top of the liquid using a ray pointing to a swinging weight. Must be normalised.
+### - Rotate & Rotate2
+Automatically generated based on the character's look direction. Used to reorientate the liquid and waves to face the character's direction.
 ### Alpha
 This value changes the transparency of the liquid
+### Smoothness
+### Occlusion
 ### Specular Colour
-### Liquid Colour
-Change the base colour of the liquid
-### Animated Texture
-This texture is visible inside of the liquid
-### Texture Speed
-The speed that the inner texture travels around the liquid
+### - Wave Deform Texture:
+This texture is automatically generated via a compute shader, and applies a deform to the top plane of the liquid to simulate waves
+
 ### Foam Blend Blend Sharpness and Foam Height
 These values are intrinsically linked to change the look of the foam, these will eventually be controlled by script to adapt the foam to changing heights as values will need to be adjusted to get the perfect look at all times.
 ### Foam Speed
 The rate at which the foam texture if applied moves
-### Foam Coverage
-The Opacity of the Foam
+### Foam Colour
+The colour that the foam texture will be modified to.
 ### Foam Texture
 The texture projected on top of the liquid to emulate foam.
+
+##Shader Liquid Subgraph Controls
+### Triplanar subgraph applied to XY, YZ and XZ planes. Intention is to make it easy to swap out without changing the physics.
+### Liquid Colour
+The Colour that the subgraph will be changed to 
+### Brightness
+The brightness of the subgraph's emission
+### Tiling
+The density of the XY and YZ planes
+### Top Tiling
+The density of the XZ plane
+### Texture Speed
+The speed of the subgraphs' texture
+##Texture Ani Blend
+Point at which the subraph's animation fades to repeat
+## Contrast
+Contrast of the subraph
+
+
 
 ## SCRIPT Variables
 ### Damping
