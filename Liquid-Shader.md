@@ -1,4 +1,5 @@
 # Liquid Shader
+![liquidshadergaph](https://user-images.githubusercontent.com/48538578/120879383-45516e00-c606-11eb-87e9-e928f4f98fea.png)
 ![liquiddemo](https://user-images.githubusercontent.com/48538578/120878733-a3c81d80-c601-11eb-993a-d73c9c96be69.gif)
 ## How to use the current iteration of the Liquid Shader (Everything subject to change)
 ## List of currently implemented variables
