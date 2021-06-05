@@ -42,6 +42,7 @@ The - colour that the foam texture will be modified to.
 The texture projected on top of the liquid to emulate foam.
 
 ## Shader Liquid Subgraph Controls
+![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/48538578/120880505-5bfbc300-c60e-11eb-85dc-a252fc460f02.gif)
 ### Triplanar subgraph applied to XY, YZ and XZ planes. Intention is to make it easy to swap out without changing the physics.
 ### - Liquid Colour
 The Colour that the subgraph will be changed to 
