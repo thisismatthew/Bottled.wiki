@@ -59,8 +59,6 @@ Contrast of the subraph
 The rate at which the wave wobbling returns to neutral
 ### Spring Stiffness
 How easily the waves are manipulated
-### Vertical Limit
-Limits the acceleration applied to the waves
 
 ## SPRING WEIGHT VARIABLES
 The Spring Weight in the hierarchy is what controls the wobbling of the liquid, adjusting the variables in the spring weight will change the way it behaves, and as such the liquid will follow. 
@@ -70,7 +68,11 @@ The Spring Weight in the hierarchy is what controls the wobbling of the liquid, 
 - Agitation based foam
 - More realistic foam, with deformation
 - Better Waves
-- Better Cropping
+- Better Colour customization
+
+## Known Issues
+- Wave deformation changes water level slightly
+- Cropping slightly off
 
 
 
