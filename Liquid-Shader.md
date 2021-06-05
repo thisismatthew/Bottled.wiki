@@ -17,38 +17,38 @@ This float is used for the cropping of deformations outside of the bottle's boun
 Automatically generated angle for the top of the liquid using a ray pointing to a swinging weight. Must be normalised.
 ### - Rotate & Rotate2
 Automatically generated based on the character's look direction. Used to reorientate the liquid and waves to face the character's direction.
-### Alpha
+### - Alpha
 This value changes the transparency of the liquid
-### Smoothness
-### Occlusion
-### Specular Colour
+### - Smoothness
+### - Occlusion
+### - Specular Colour
 ### - Wave Deform Texture:
 This texture is automatically generated via a compute shader, and applies a deform to the top plane of the liquid to simulate waves
 
-### Foam Blend Blend Sharpness and Foam Height
+### - Foam Blend Blend Sharpness and Foam Height
 These values are intrinsically linked to change the look of the foam, these will eventually be controlled by script to adapt the foam to changing heights as values will need to be adjusted to get the perfect look at all times.
-### Foam Speed
+### - Foam Speed
 The rate at which the foam texture if applied moves
-### Foam Colour
-The colour that the foam texture will be modified to.
-### Foam Texture
+### - Foam Colour
+The - colour that the foam texture will be modified to.
+### - Foam Texture
 The texture projected on top of the liquid to emulate foam.
 
-##Shader Liquid Subgraph Controls
+## Shader Liquid Subgraph Controls
 ### Triplanar subgraph applied to XY, YZ and XZ planes. Intention is to make it easy to swap out without changing the physics.
-### Liquid Colour
+### - Liquid Colour
 The Colour that the subgraph will be changed to 
-### Brightness
+### - Brightness
 The brightness of the subgraph's emission
-### Tiling
+### - Tiling
 The density of the XY and YZ planes
-### Top Tiling
+### - Top Tiling
 The density of the XZ plane
-### Texture Speed
+### - Texture Speed
 The speed of the subgraphs' texture
-##Texture Ani Blend
+### - Texture Ani Blend
 Point at which the subraph's animation fades to repeat
-## Contrast
+### - Contrast
 Contrast of the subraph
 
 
