@@ -8,4 +8,7 @@ One example of this is this tool used to test the splines in the game. The Splin
 
 ![DebugLine](https://user-images.githubusercontent.com/47026654/120732880-65f7c600-c529-11eb-870c-c10295c9069c.gif)
 
-Another example of using unity's tools in a playtesting scene can be seen here, where using a DebugLine to show where the player is in relation to its respawn point so that we can test the players death and respawn scripts. 
+Another example of using unity's tools in a playtesting scene can be seen here, where using a DebugLine to show where the player is in relation to its respawn point so that we can test the players death and respawn scripts.
+
+Debug Ray was also useful for aligning the wobble with the character's rotation.
+![ray](https://user-images.githubusercontent.com/48538578/120879644-3ec3f600-c608-11eb-9570-72827eaa25fd.png)
