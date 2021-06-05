@@ -4,7 +4,7 @@
 ## How to use the Liquid Shader Works
 The liquid shader uses Spring weight that spins around and towards a point above the player character to generate a normal vector via script.
 The normal is used to create a ray, that finds the angles to align the rotation of the liquid.
-The Normal is passed to the shader, and the mesh is compressed to a height based on a variable and angle based on the normal. Vertices that would be compressed outside of the spherical mesh are pushed inwards. The velocity of the character creates a Sine wave that the script passes to a compute shader. The compute shader applies the wave to a series of 16x16 springs that pull on eachother. The positions of these springs are used to generate a 2D texture in black and white which the script passes to the shader to manipulate the top of the mesh to create waves.
+The Normal is passed to the shader, and the mesh is compressed to a height based on a variable and angle based on the normal. Vertices that would be compressed outside of the spherical mesh are pushed inwards. The velocity of the character creates a Sine wave that the script passes to a compute shader. The compute shader applies the wave to a series of 16x16 springs that pull on eachother. The positions of these springs are used to generate a 2D texture in black and white which the script passes on to the shader. The shader applies this texture to the flat top of the mesh to deform it and create waves.
 
 ## List of currently implemented variables
 
