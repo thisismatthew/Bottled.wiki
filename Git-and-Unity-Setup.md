@@ -14,7 +14,7 @@ The basics for setting up the repository and unity:
 ## Unity
 * Download [Unity Hub](https://unity3d.com/get-unity/download)
 
-* download [Unity version 2020.2.2f1](https://unity3d.com/get-unity/download/archive)
+* Download [Unity version 2020.2.2f1](https://unity3d.com/get-unity/download/archive)
 
 * You can now launch Bottled up in the Unity Hub.
 
