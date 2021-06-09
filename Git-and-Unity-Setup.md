@@ -12,6 +12,7 @@ The basics for setting up the repository and unity:
 * Paste the copied URL from the online repository and the source and choose a desired location and name for the folder on your local device
 
 ## Unity
+* Download [Unity Hub](https://unity3d.com/get-unity/download)
 
 * download [Unity version 2020.2.2f1](https://unity3d.com/get-unity/download/archive)
 
