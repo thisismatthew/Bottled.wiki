@@ -100,22 +100,21 @@ The programming team uses[ this trello](https://trello.com/b/VpaMTU71) to track 
 - Placeholder Witch Asset
 ```
 
-## Milestone Two: Bottled ALPHA 2.0 - Potion Powerups & Asset Creation (2/8/21 - 31/8/21)
-Within this month of development, we aim to focus on adding in the potion powerups and the puzzle systems that support them, as well as producing assets to flesh out the main level. When we reach this milestone at the end of this period of development we will have reached the feature lock on the game for the PAX demo. 
+## Milestone Two: Bottled ALPHA 2.0 - Potion Powerups & Asset Creation (2/8/21 - 29/8/21)
+Within this month of development, we aim to focus on adding in the potion powerups and the puzzle systems that support them, as well as producing assets to flesh out the main level. When we reach this milestone at the end of this period of development we will have a more developed Alpha ready for in depth user playtesting, to help guide our early Beta development. 
 
 ### Iteration 1
 ### Iteration 2
 ### Iteration 3
 ### Iteration 4
 
-## Milestone Three: Bottled BETA 1.0 - Playtesting, Bugfixes, & Redesigns (2/8/21 - 29/8/21)
-During this month of development, we will be focused on tweaking and making changes to the game using the tools we have developed. Getting the jump to feeling just right, playing through the challenges in the levels, etc... Identifying what aspects of the game feel fun to play and what needs work. 
+## Milestone Three: Bottled BETA 1.0 - Playtesting, Redesigns, & Design Lock (30/8/21 - 17/9/21)
+During this month of development, we will be focused on tweaking and making changes to the game using the tools we have developed. By the end of this milestone, we will have conducted formal playtests and have written documentation of the remaining tasks in each area of development (model checklist/animation checklist/ sound design checklist/ Asset implementation checklist, etc). 
 
 ### Iteration 1
 ### Iteration 2
 ### Iteration 3
-### Iteration 4
 
-## Milestone Four: Bottled BETA 2.0 - Bugfixing & and PAX Build (30/9/21 - 7/10/21)
+## Milestone Four: Bottled BETA 2.0 - Bugfixing & and PAX Build (20/9/21 - 7/10/21)
 This final week will be used for preparing the PAX demo and supporting materials for the booth. Mostly bug fixing and final tweaking of values. There should be backup builds stored on multiple drives throughout the week. 
 
