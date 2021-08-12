@@ -104,17 +104,50 @@ The programming team uses[ this trello](https://trello.com/b/VpaMTU71) to track 
 Within this month of development, we aim to focus on adding in the potion powerups and the puzzle systems that support them, as well as producing assets to flesh out the main level. When we reach this milestone at the end of this period of development we will have a more developed Alpha ready for in depth user playtesting, to help guide our early Beta development. 
 
 ### Iteration 1
+**Programming**
+```diff
++ Better Jumping
++ Improved camera systems w/ Cinemachine
++ WitchFyre Potion Implementation (blacklight, lighting flammable objects, fire animation)
++ Final tweaks to potion liquid system & bug fixes
++ Ingredients tweaks and bugfixes
++ Fix Levitating objects so that they are not sliding the player around.
++ Scripted sequence moment for the ladel 
+```
+**Design**
+```diff
++ Draw over of floor plan to rough out "Hub & Spoke" ingredient path loops
+    1. to the tea ingredient, 
+    2. then to fire ingredient, 
+    3. then (using blacklight witch fire) to the gravity ingredient, 
+    4. then (using levitation pours and floaty jumps) to the final ingredient.
++ Create Standard Movement Test Level (to set parameters of jump distances/heights, lethal fall distances etc)
+```
+**Art**
+```diff
++ Texturing assets 
++ Numbered list for unity  to put in the floorboards create paint by numbers
++ Draw Level Design Floorplan
++ Define the pipeline for texturing and importing materials and objects into unity (documentation)
+```
 ### Iteration 2
 ### Iteration 3
 ### Iteration 4
 
-## Milestone Three: Bottled BETA 1.0 - Playtesting, Redesigns, & Design Lock (30/8/21 - 17/9/21)
+## Milestone Three: Bottled BETA 1.0 - Playtesting Session, Redesigns, & Design Lock (30/8/21 - 17/9/21)
 During this month of development, we will be focused on tweaking and making changes to the game using the tools we have developed. By the end of this milestone, we will have conducted formal playtests and have written documentation of the remaining tasks in each area of development (model checklist/animation checklist/ sound design checklist/ Asset implementation checklist, etc). 
 
 ### Iteration 1
 ### Iteration 2
 ### Iteration 3
 
-## Milestone Four: Bottled BETA 2.0 - Bugfixing & and PAX Build (20/9/21 - 7/10/21)
-This final week will be used for preparing the PAX demo and supporting materials for the booth. Mostly bug fixing and final tweaking of values. There should be backup builds stored on multiple drives throughout the week. 
+## Milestone Four: Bottled BETA 2.0 - Playtesting Session, Bugfixing, Polishing (20/9/21 - 10/10/21)
 
+### Iteration 1
+### Iteration 2
+### Iteration 3
+
+## Milestone Five: Bottled Beta 3.0 - itch.io Release (Bugfixes), & Marketing & Documentation (11/10/21 - 24/10/21)
+
+### Iteration 1
+### Iteration 2
