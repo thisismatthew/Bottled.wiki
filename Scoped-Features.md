@@ -12,8 +12,8 @@ Through voting on the priority of each item we have essentially narrowed down ou
 + Dynamic Camera
 + Cracking/Resetting
 + Walking
-+ Pushing
-+ Pulling
++ Object Interaction
++ Dialogue Events (no options, just hints)
 - Ledge Clim
 - Rolling
 - Coyote Time
