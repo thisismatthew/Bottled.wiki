@@ -112,7 +112,7 @@ Within this month of development, we aim to focus on adding in the potion poweru
 + Final tweaks to potion liquid system & bug fixes
 + Ingredients tweaks and bugfixes
 + Fix Levitating objects so that they are not sliding the player around.
-+ Scripted sequence moment for the ladel 
++ Scripted Camera Sequences 
 ```
 **Design**
 ```diff
@@ -131,8 +131,45 @@ Within this month of development, we aim to focus on adding in the potion poweru
 + Define the pipeline for texturing and importing materials and objects into unity (documentation)
 ```
 ### Iteration 2
-### Iteration 3
-### Iteration 4
+**Programming**
+```diff
++ Dialogue System
++ Levitation Potion Implementation
++ Ladle Sparkle Effects
++ Jump Shadow/Marker
++ Better Ropes (that wiggle with physics)
++ Foot Cloud Markers
++ 2.5D Sidescrolling Areas
++ Fire Particles 
+```
+**Design**
+```diff
++ Pathways Development
++ Jump and Movement Variable Tweaks
+```
+**Art**
+```diff
++ Master Asset List
++ Asset Texturing
++ Asset Modelling
++ Noodles Rigging
++ Witch Modelling/Character Design
++ Potion/Particle Effects Visual References
+```
+
+**Audio**
+```diff
++ Audio Assets Scheduling
++ Assets List
+```
+
+**Writing**
+```diff
++ Entrance Sequence Dialogue
++ Ingredients Pickup Dialogue
++ Potion/Ladle Sequence Dialogue
++ End Sequence Dialogue
+```
 
 ## Milestone Three: Bottled BETA 1.0 - Playtesting Session, Redesigns, & Design Lock (30/8/21 - 17/9/21)
 During this month of development, we will be focused on tweaking and making changes to the game using the tools we have developed. By the end of this milestone, we will have conducted formal playtests and have written documentation of the remaining tasks in each area of development (model checklist/animation checklist/ sound design checklist/ Asset implementation checklist, etc). 
