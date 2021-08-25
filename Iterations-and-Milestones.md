@@ -146,6 +146,8 @@ Within this month of development, we aim to focus on adding in the potion poweru
 ```diff
 + Pathways Development
 + Jump and Movement Variable Tweaks
++ Playtesting Feedback Form
++ Asset Implementation (put models into the scene)
 ```
 **Art**
 ```diff
@@ -161,6 +163,7 @@ Within this month of development, we aim to focus on adding in the potion poweru
 ```diff
 + Audio Assets Scheduling
 + Assets List
++ Asset Sourcing
 ```
 
 **Writing**
@@ -171,16 +174,43 @@ Within this month of development, we aim to focus on adding in the potion poweru
 + End Sequence Dialogue
 ```
 
-## Milestone Three: Bottled BETA 1.0 - Playtesting Session, Redesigns, & Design Lock (30/8/21 - 17/9/21)
+## Milestone Three: Bottled BETA 1.0 - Playtesting Session, Redesigns, & Design Lock (5/9/21 - 17/9/21)
 During this month of development, we will be focused on tweaking and making changes to the game using the tools we have developed. By the end of this milestone, we will have conducted formal playtests and have written documentation of the remaining tasks in each area of development (model checklist/animation checklist/ sound design checklist/ Asset implementation checklist, etc). 
 
-### Iteration 1
-### Iteration 2
-### Iteration 3
+### Iteration 1 - **Playtest Session One**
+**Programming**
+```diff
++ Bugfixing
++ Potion Visuals Development
++ Potion Powers Visual Development
++ Dialogue & Audio Scripting Sequence Development
+```
+**Design**
+```diff
++ Responding to Feedback.
++ Pathway Development
++ Asset Implementation
+```
+**Art**
+```diff
++ Asset Texturing
++ Asset Modelling
+```
+**Audio**
+```diff
++ Asset Sourcing
++ Asset Implementation
+```
+**Writing**
+```diff
++ Pickups
+```
+
+### Iteration 2 - TBD
 
 ## Milestone Four: Bottled BETA 2.0 - Playtesting Session, Bugfixing, Polishing (20/9/21 - 10/10/21)
 
-### Iteration 1
+### Iteration 1 - **Playtest Session Two**
 ### Iteration 2
 ### Iteration 3
 
