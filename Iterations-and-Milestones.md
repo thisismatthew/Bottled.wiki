@@ -191,6 +191,7 @@ During this month of development, we will be focused on tweaking and making chan
 + Responding to Feedback.
 + Pathway Development
 + Asset Implementation
++ Release Plan Document
 ```
 **Art**
 ```diff
