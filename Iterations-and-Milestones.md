@@ -140,7 +140,8 @@ Within this month of development, we aim to focus on adding in the potion poweru
 + Better Ropes (that wiggle with physics)
 + Foot Cloud Markers
 + 2.5D Sidescrolling Areas
-+ Fire Particles 
++ Fire Particles
++ Smash Liquid
 ```
 **Design**
 ```diff
