@@ -29,7 +29,12 @@ The roles and responsibilities on a small-scale project like ours will shift thr
 
 ## Jesse Gallo-Carson
  - Gameplay Designer
- - Level Designer<br/>
+ - Level Designer
+ - Lighting director <br/>
+
+## Jeremy Vides
+ - Audio Producer/Folio Artist
+ - 34 modeler <br/>
 
 ## Lachlan Becirovic
  - Producer
