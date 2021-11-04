@@ -34,7 +34,7 @@ The roles and responsibilities on a small-scale project like ours will shift thr
 
 ## Jeremy Vides
  - Audio Producer/Folio Artist
- - 34 modeler <br/>
+ - 3D modeler <br/>
 
 ## Lachlan Becirovic
  - Producer
